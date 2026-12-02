@@ -96,7 +96,7 @@ impl Dial {
 mod test {
     use std::{collections::HashMap, str::FromStr, u32, vec};
 
-    use crate::day1::{Dial, Rotation};
+    use crate::aoc_2025::day1::{Dial, Rotation};
 
     #[test]
     fn dial_should_wrap() {

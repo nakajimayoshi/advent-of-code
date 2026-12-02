@@ -1,7 +1,11 @@
-mod day1;
-mod day2;
+use tokio::runtime::Handle;
 
-fn main() {
-    // day1::solution()
-    day2::solution();
+mod aoc_2025;
+mod aoc_2026;
+mod meta;
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    aoc_2026::day1::solution().await?;
+    Ok(())
 }
